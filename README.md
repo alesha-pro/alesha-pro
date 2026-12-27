@@ -11,7 +11,7 @@
 
 ## Who I Am
 
-Infrastructure lead by day. By night I tear open MoE inference engines, write CUDA kernels and pure x86-64 assembly, abliterate and quantize frontier open-weight models, and benchmark everything on a hand-built **4x RTX 3090 (96 GB VRAM) + 512 GB 8-channel EPYC rig**.
+Inference engineer at a cloud platform by day. By night I tear open MoE inference engines, write CUDA kernels and pure x86-64 assembly, abliterate and quantize frontier open-weight models, and benchmark everything on a hand-built **4x RTX 3090 (96 GB VRAM) + 512 GB 8-channel EPYC rig**.
 
 Most local-AI advice online is written by people guessing from vibes or assuming everyone owns an H100. I run it on 2020 consumer cards, keep the raw JSON traces and exact launch flags, and ship whatever actually moves the needle.
 
